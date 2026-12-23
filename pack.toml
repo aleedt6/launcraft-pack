@@ -1,0 +1,317 @@
+[pack]
+name = "SERVER QUE VOY A ABANDONAR A LA SEMANA"
+minecraft = "1.21.1"
+fabric_loader = "0.20.1"
+min_launcher = "1.0.0"
+sequence = 1
+repo = "aleedt6/launcraft-pack"
+
+[[mods]]
+source = "modrinth"
+project = "advanced-netherite"
+version = "fabric-2.3.1-mc1.21.1"
+
+[[mods]]
+source = "modrinth"
+project = "animal_feeding_trough"
+version = "1.1.2+1.21.1"
+
+[[mods]]
+source = "modrinth"
+project = "another-furniture"
+version = "4.0.2"
+
+[[mods]]
+source = "modrinth"
+project = "appleskin"
+version = "3.0.6+mc1.21"
+
+[[mods]]
+source = "modrinth"
+project = "architectury-api"
+version = "13.0.12+fabric"
+
+[[mods]]
+source = "modrinth"
+project = "asyncparticles"
+version = "21.1.4.14"
+
+[[mods]]
+source = "modrinth"
+project = "badoptimizations"
+version = "3.0.1"
+
+[[mods]]
+source = "modrinth"
+project = "balm"
+version = "21.0.68+fabric-1.21.1"
+
+[[mods]]
+source = "modrinth"
+project = "cardinal-components-api"
+version = "6.1.3"
+
+[[mods]]
+source = "modrinth"
+project = "carry-on"
+version = "2.2.8"
+
+[[mods]]
+source = "modrinth"
+project = "cloth-config"
+version = "15.0.166+fabric"
+
+[[mods]]
+source = "modrinth"
+project = "cristel-lib"
+version = "fabric-1.21.1-3.1.7"
+
+[[mods]]
+source = "modrinth"
+project = "dungeons-and-taverns"
+version = "v4.4.4+mod"
+
+[[mods]]
+source = "modrinth"
+project = "dungeons-and-taverns-ancient-city-overhaul"
+version = "v2+mod"
+
+[[mods]]
+source = "modrinth"
+project = "dynamictrees"
+version = "1.7.2-BETA"
+
+[[mods]]
+source = "modrinth"
+project = "entityculling"
+version = "1.12.3"
+
+[[mods]]
+source = "modrinth"
+project = "fabric-api"
+version = "0.116.19+1.21.1"
+
+[[mods]]
+source = "modrinth"
+project = "fabric-language-kotlin"
+version = "1.14.4+kotlin.2.5.0"
+
+[[mods]]
+source = "modrinth"
+project = "ferrite-core"
+version = "7.0.3-fabric"
+
+[[mods]]
+source = "modrinth"
+project = "forge-config-api-port"
+version = "v21.1.6-1.21.1-Fabric"
+
+[[mods]]
+source = "modrinth"
+project = "geckolib"
+version = "4.9.6"
+
+[[mods]]
+source = "modrinth"
+project = "immediatelyfast"
+version = "1.6.15+1.21.1-fabric"
+
+[[mods]]
+source = "modrinth"
+project = "immersive-armors"
+version = "1.7.7+1.21.1"
+
+[[mods]]
+source = "modrinth"
+project = "immersive-optimization"
+version = "0.3.0+1.21.1"
+
+[[mods]]
+source = "modrinth"
+project = "iris"
+version = "1.8.14-beta.1+1.21.1-fabric"
+
+[[mods]]
+source = "modrinth"
+project = "jade"
+version = "15.10.6+fabric"
+
+[[mods]]
+source = "modrinth"
+project = "jei"
+version = "19.76.1.484"
+
+[[mods]]
+source = "modrinth"
+project = "lukis-grand-capitals"
+version = "1.1.3+mod"
+
+[[mods]]
+source = "modrinth"
+project = "mezzconfig"
+version = "0.7.6"
+
+[[mods]]
+source = "modrinth"
+project = "modmenu"
+version = "11.0.5"
+
+[[mods]]
+source = "modrinth"
+project = "mru"
+version = "1.0.41+1.21.1-fabric"
+
+[[mods]]
+source = "modrinth"
+project = "mythic-upgrades"
+version = "5.1.1"
+
+[[mods]]
+source = "modrinth"
+project = "naturalist"
+version = "2.0.7+1.21.1-fabric"
+
+[[mods]]
+source = "modrinth"
+project = "owo-lib"
+version = "0.12.15.4+1.21"
+
+[[mods]]
+source = "modrinth"
+project = "placeholder-api"
+version = "2.4.2+1.21"
+
+[[mods]]
+source = "modrinth"
+project = "resourceful-config"
+version = "3.0.11"
+
+[[mods]]
+source = "modrinth"
+project = "ribbits"
+version = "4.1.6"
+
+[[mods]]
+source = "modrinth"
+project = "sodium"
+version = "mc1.21.1-0.8.15-fabric"
+
+[[mods]]
+source = "modrinth"
+project = "sorted"
+version = "0.4.0+1.21.1"
+
+[[mods]]
+source = "modrinth"
+project = "sound"
+version = "2.4.22+lts+1.21.1-fabric"
+
+[[mods]]
+source = "modrinth"
+project = "structure-layout-optimizer"
+version = "1.0.14+1.21.1-fabric"
+
+[[mods]]
+source = "modrinth"
+project = "talkbubbles"
+version = "1.0.8+1.21.1"
+
+[[mods]]
+source = "modrinth"
+project = "terrablender"
+version = "4.1.0.8"
+
+[[mods]]
+source = "modrinth"
+project = "torchmaster"
+version = "21.1.13-release"
+
+[[mods]]
+source = "modrinth"
+project = "towns-and-towers"
+version = "1.13.11"
+
+[[mods]]
+source = "modrinth"
+project = "travelersbackpack"
+version = "1.21.1-10.1.41"
+
+[[mods]]
+source = "modrinth"
+project = "veinminer"
+version = "2.14.1"
+
+[[mods]]
+source = "modrinth"
+project = "waystones"
+version = "21.1.48+fabric-1.21.1"
+
+[[mods]]
+source = "modrinth"
+project = "when-dungeons-arise"
+version = "2.1.68"
+
+[[mods]]
+source = "modrinth"
+project = "xaeros-minimap"
+version = "fabric-1.21.1-26.6.0"
+
+[[mods]]
+source = "modrinth"
+project = "xaeros-world-map"
+version = "fabric-1.21.1-1.47.0"
+
+[[mods]]
+source = "modrinth"
+project = "yacl"
+version = "3.8.2+1.21.1-fabric"
+
+[[mods]]
+source = "modrinth"
+project = "yungs-api"
+version = "1.21.1-Fabric-5.1.9"
+
+[[mods]]
+source = "modrinth"
+project = "yungs-better-desert-temples"
+version = "1.21.1-Fabric-4.1.5"
+
+[[mods]]
+source = "modrinth"
+project = "yungs-better-dungeons"
+version = "1.21.1-Fabric-5.1.4"
+
+[[mods]]
+source = "modrinth"
+project = "yungs-better-end-island"
+version = "1.21.1-Fabric-3.1.2"
+
+[[mods]]
+source = "modrinth"
+project = "yungs-better-jungle-temples"
+version = "1.21.1-Fabric-3.1.2"
+
+[[mods]]
+source = "modrinth"
+project = "yungs-better-mineshafts"
+version = "1.21.1-Fabric-5.1.1"
+
+[[mods]]
+source = "modrinth"
+project = "yungs-better-nether-fortresses"
+version = "1.21.1-Fabric-3.1.5"
+
+[[mods]]
+source = "modrinth"
+project = "yungs-better-ocean-monuments"
+version = "1.21.1-Fabric-4.1.2"
+
+[[mods]]
+source = "modrinth"
+project = "yungs-better-strongholds"
+version = "1.21.1-Fabric-5.1.3"
+
+[[mods]]
+source = "modrinth"
+project = "yungs-better-witch-huts"
+version = "1.21.1-Fabric-4.1.1"
